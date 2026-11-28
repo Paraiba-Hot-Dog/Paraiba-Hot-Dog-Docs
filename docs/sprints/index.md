@@ -1,4 +1,21 @@
-## Sprint 1 - 02/09/2026 a 15/09/2026
+## RESUMO GERAL DO SEMESTRE
+
+Ao longo do semestre, foram realizadas quatro sprints, totalizando 44 entregas entre funcionalidades, tarefas técnicas e correções. O trabalho abrangeu a organização do projeto, a evolução da infraestrutura e o aprimoramento dos fluxos de atendimento e gestão da plataforma Paraíba Hot Dog.
+
+Na primeira etapa, foram migrados os repositórios para a organização do cliente, padronizados os processos de desenvolvimento e atualizados os serviços de hospedagem e autenticação, com adoção do Supabase e aquisição de domínio personalizado. Também foram entregues melhorias nas seções institucionais, na listagem de clientes e na homologação ponta a ponta da plataforma.
+
+Nas sprints seguintes, o foco esteve na experiência de uso e nos recursos de gestão: melhorias no fluxo e na fila de pedidos, recuperação de senha, gestão de clientes e pontos de fidelidade, exportação de relatórios e implementação do painel de aquisição e conversão. O cardápio recebeu ajustes visuais e de responsividade, padronização de imagens e suporte a combos e grupos de complementos. Também foi desenvolvido um protótipo de integração com o iFood em ambiente de testes.
+
+A etapa final concentrou-se em necessidades da operação, incluindo cadastro manual de clientes, identificação de pedidos para viagem, edição de observações dos itens e upload de imagens no Supabase Storage. Foram corrigidos problemas no cálculo e na finalização de pedidos, na alteração de pedidos já pagos, no resgate de pontos de fidelidade, no carregamento de permissões e nos horários apresentados nos relatórios. Essas entregas contribuíram para adequar a plataforma à rotina do restaurante.
+
+A plataforma já está sendo utilizada pelo cliente em produção, com mais de 500 vendas realizadas em um dos restaurantes de sua rede. Seguimos acompanhando o uso da plataforma para que o cliente continue tendo uma experiência agradável, identificando necessidades e oportunidades de melhoria a partir da operação real.
+
+## Sprints do semestre
+
+Selecione uma sprint para visualizar as entregas.
+
+<details class="sprint-card" markdown="1">
+<summary>Sprint 1 - 02/09/2026 a 15/09/2026</summary>
 
 O planejamento desta sprint está no [milestone Sprint 01](https://github.com/Paraiba-Hot-Dog/Paraiba-Hot-Dog-Docs/milestone/1?closed=1).
 
@@ -102,9 +119,10 @@ O planejamento desta sprint está no [milestone Sprint 01](https://github.com/Pa
 
 ![Resumo da Sprint 01](../img/milestone-sprint-01.png)
 
----
+</details>
 
-## Sprint 2 - 16/09/2026 a 07/10/2026
+<details class="sprint-card" markdown="1">
+<summary>Sprint 2 - 16/09/2026 a 07/10/2026</summary>
 
 O planejamento desta sprint está no [milestone Sprint 02](https://github.com/Paraiba-Hot-Dog/Paraiba-Hot-Dog-Docs/milestone/2?closed=1).
 
@@ -174,9 +192,10 @@ O planejamento desta sprint está no [milestone Sprint 02](https://github.com/Pa
 
 ![Resumo da Sprint 02](../img/milestone-sprint-02.png)
 
----
+</details>
 
-## Sprint 3 - 08/10/2026 a 28/10/2026
+<details class="sprint-card" markdown="1">
+<summary>Sprint 3 - 08/10/2026 a 28/10/2026</summary>
 
 O planejamento desta sprint está no [milestone Sprint 03](https://github.com/Paraiba-Hot-Dog/Paraiba-Hot-Dog-Docs/milestone/3).
 
@@ -242,9 +261,10 @@ O planejamento desta sprint está no [milestone Sprint 03](https://github.com/Pa
 - _Início da Sprint:_ 08/10/2026
 - _Fim da Sprint:_ 28/10/2026
 
----
+</details>
 
-## Sprint 4 - 02/11/2026 a 18/11/2026
+<details class="sprint-card" markdown="1">
+<summary>Sprint 4 - 02/11/2026 a 18/11/2026</summary>
 
 O planejamento desta sprint está no [milestone Sprint 04](https://github.com/Paraiba-Hot-Dog/Paraiba-Hot-Dog-Docs/milestone/4).
 
@@ -337,3 +357,7 @@ Link para o video da [reunião de apresentação](https://drive.google.com/file/
 - _Total de HU/TT concluídas:_ **14**
 - _Início da Sprint:_ 02/11/2026
 - _Fim da Sprint:_ 18/11/2026
+
+---
+
+</details>

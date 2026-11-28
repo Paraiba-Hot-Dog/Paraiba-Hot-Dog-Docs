@@ -3,3 +3,44 @@
 .md-typeset iframe {
   border-radius: 8px;
 }
+
+/* Cards expansíveis das sprints. */
+.md-typeset details.sprint-card {
+  margin: 1rem 0;
+  padding: 0 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  font-size: inherit;
+}
+
+.md-typeset details.sprint-card > summary {
+  margin: 0 -1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background: var(--md-code-bg-color);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: disclosure-closed inside;
+}
+
+.md-typeset details.sprint-card > summary::before,
+.md-typeset details.sprint-card > summary::after {
+  display: none;
+}
+
+.md-typeset details.sprint-card > summary:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+
+.md-typeset details.sprint-card[open] > summary {
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px 8px 0 0;
+  list-style-type: disclosure-open;
+}
+
+.md-typeset details.sprint-card .md-typeset__scrollwrap {
+  overflow-x: auto;
+}
